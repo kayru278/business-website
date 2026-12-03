@@ -1,0 +1,48 @@
+.navbar-brand {
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: #111;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  letter-spacing: 4px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+}
+
+.section-title {
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.product-card img {
+  height: 350px;
+  object-fit: cover;
+}
+
+.product-card {
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+footer {
+  background: #111;
+  color: white;
+}
