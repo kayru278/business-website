@@ -33,7 +33,7 @@ function Home() {
     <main>
       <section className="hero-section">
         <div className="container">
-          <div className="row align-items-center min-vh-75">
+          <div className="row align-items-center min-vh-100">
 
             <div className="col-md-6">
               <h1 className="display-2 fw-bold">DGCO</h1>

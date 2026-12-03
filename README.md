@@ -3,6 +3,9 @@
 ## Business Background
 
 DGCO is a streetwear clothing brand focused on everyday style, comfort, and modern fashion. The website is designed to present DGCO's clothing products and brand information in a clean and modern way.
+## Original Website
+
+https://dgco.ph/
 
 ## Why the Current Website Needs Improvement
 
