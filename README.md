@@ -98,3 +98,5 @@ npm run dev
 - Mobile-friendly navigation
 - Bootstrap and Bootswatch styling
 - Dummy product data for demonstration
+## Final Project
+This website was created as a frontend redesign project for the DGCO clothing brand.
