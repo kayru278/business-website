@@ -42,6 +42,16 @@ The Contact page provides DGCO's contact information and a frontend contact form
 
 ## Installation and Setup
 
+## Clone the Repository
+
+Clone the project from GitHub using:
+
+```bash
+git clone https://github.com/kayru278/business-website.git
+```
+
+Then open the project folder in VS Code.
+
 ### Windows
 
 1. Open the project folder in VS Code.
